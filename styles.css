@@ -1,2 +1,12 @@
 
 /* Your CSS Code here. */
+.acio{
+	width:150px;
+    height:150px;
+	background-color:#000000
+}
+.hello-acio{
+	text-color:#ffffff;
+	margin-left:32px;
+	padding:10px;
+}
